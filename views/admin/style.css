@@ -1,0 +1,222 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+
+/* Header */
+header {
+    background-color: #b3b3b3;
+    padding: 10px 20px;
+    height: 60px;
+
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 40px;
+    margin-right: 10px;
+}
+
+.logo h1 {
+    font-size: 24px;
+}
+
+.user-info {
+    text-align: right;
+    display: flex;
+}
+
+.user-info p {
+    margin-right: 10px;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.user-info a {
+    font-size: 14px;
+    color: black;
+    text-decoration: underline;
+}
+
+
+
+
+/* Sidebar */
+.sidebar {
+    width: 160px;
+    height: 600px;
+    padding: 20px 10px;
+    /* box-shadow: 0 0 5px #ccc; */
+    background-color: white;
+}
+
+.sidebar h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.sidebar ul {
+    list-style: none;
+    margin-bottom: 15px;
+}
+
+.sidebar ul li {
+    margin-left: 10px;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.sidebar ul li a {
+    text-decoration: none;
+    color: black;
+}
+.sidebar ul li a:hover {
+    color: #007bff;
+}
+/* Nội dung */
+main.admin-content {
+    padding-left: 180px;
+    margin-top: -580px;
+}
+
+
+/* table*/
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+thead {
+    background-color: #007bff;
+    color: white;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border: 1px solid #ccc;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+a {
+    color: #007bff;
+    text-decoration: none;
+}
+.edit-link {
+    background-color: #28a745;
+    color: white; 
+    font-weight: bold;
+}
+
+.edit-link:hover {
+    background-color: white;
+    color: green;
+    text-decoration: none;
+}
+
+.delete-link {
+    background-color: #dc3545;
+    color: white; 
+    font-weight: bold;
+}
+
+.delete-link:hover {
+    background-color: white;
+    color: red;
+    text-decoration: none;
+}
+
+
+a:hover {
+    text-decoration: underline;
+    color: #0056b3;
+}
+
+/* admincontent */
+.admin-content {
+    
+    
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+
+.admin-content h1,
+.admin-content h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #333;
+    border-left: 4px solid #4f46e5;
+    padding-left: 10px;
+}
+
+.admin-content form {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+
+.admin-content label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #444;
+}
+
+.admin-content input[type="text"],
+.admin-content select {
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+.admin-content input[type="text"]:focus,
+.admin-content select:focus {
+    border-color: #4f46e5;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(79,70,229,0.2);
+}
+
+.admin-content button {
+    background: #4f46e5;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.admin-content button:hover {
+    background: #4338ca;
+}
+
